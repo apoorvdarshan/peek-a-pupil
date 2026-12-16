@@ -1,39 +1,54 @@
-# Peek-A-Pupil
+# 👁️ Peek-A-Pupil – Gesture-Controlled Horror Eye 👁️
 
-A monstrous eye follows your hand through the webcam. Make a fist to shut it. Open your hand and it starts watching again.
+Peek-A-Pupil is a **horror-themed, interactive web app** where a monstrous eye tracks your real-time hand gestures using your webcam. Powered by **MediaPipe** and **JavaScript**, it responds to palm movement, blinks when you fist, and turns red when you point — creating a truly creepy and immersive experience.
 
-**[Try Peek-A-Pupil](https://peek-a-pupil.apoorvdarshan.com)** · [Watch the demo](#demo) · [Source on GitHub](https://github.com/apoorvdarshan/peek-a-pupil)
+## 🔗 Live Preview
 
-Allow camera access, then hold one open hand in view. Use **☰** to bring up the gesture guide or **🔇** beside the title to start the optional horror soundtrack. Press the music button again to pause it.
+🎯 [https://peek-a-pupil.apoorvdarshan.com](https://peek-a-pupil.apoorvdarshan.com)
 
-| Gesture | What the eye does |
-| --- | --- |
-| Show an open palm | Opens |
-| Move your hand across the frame | Follows your wrist |
-| Point your index finger up and curl the other fingers | Turns its pupil red |
-| Hold a fist | Stays shut until you uncurl your fingers |
-| Move your hand out of view | Closes until it sees your hand again |
+## 💻 GitHub Code
 
-## Demo
+📂 [https://github.com/apoorvdarshan/peek-a-pupil](https://github.com/apoorvdarshan/peek-a-pupil)
+
+---
+
+## 👁️ Features
+
+- 🔴 **Real-time eye tracking** with gesture recognition  
+- ✊ Blinks on closed fist, 🔴 glows red on pointing  
+- 📷 Webcam + MediaPipe hand tracking  
+- 🎵 Creepy background soundtrack with mute toggle  
+- 📱 Fully responsive layout  
+- 🍔 Collapsible gesture guide  
+- 🧟‍♂️ Horror UI design using custom fonts, shadows & colors
+
+---
+
+## ⚙️ Technologies
+
+- HTML5  
+- CSS3  
+- JavaScript  
+- MediaPipe Hands API  
+- YouTube Embed API (for audio)
+
+---
+
+## 📸 Preview
 
 https://github.com/user-attachments/assets/362996dc-bfef-4da6-a0b9-5cb139f1660c
 
-## Run locally
+---
 
-The app is plain HTML, CSS and JavaScript. With Git and Python 3 installed, serve it locally without a build step:
+## 🙌 Show Support
 
-```sh
-git clone https://github.com/apoorvdarshan/peek-a-pupil.git
-cd peek-a-pupil
-python3 -m http.server 8000 --bind 127.0.0.1
-```
+If you found this spooky and fun, give the repo a ⭐  
+Let’s connect and build creepy-cool interactive web apps!
 
-Open http://127.0.0.1:8000 and allow camera access. Keep an internet connection for MediaPipe, fonts, icons and the embedded YouTube player.
+---
 
-## How the eye follows you
+## 🧠 About the Project
 
-MediaPipe Hands processes webcam frames in the browser and tracks one hand at a time. [The gesture code](script.js) mirrors the wrist position horizontally to match the camera preview and limits the pupil’s travel to a quarter of the eye’s width.
+This site was created as a frontend-only experiment in **gesture control**, **real-time interaction**, and **creative UI/UX design**.
 
-The fist check compares fingertip distances from the wrist with the size of your palm. Pointing depends on which fingertips sit above their middle joints. If the pupil won’t turn red, try pointing toward the top of the frame instead of straight at the camera.
-
-Made by [Apoorv Darshan](https://github.com/apoorvdarshan) · [MIT License](LICENSE)
+Made by [Apoorv Darshan](https://github.com/apoorvdarshan)
