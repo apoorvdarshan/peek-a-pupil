@@ -3,7 +3,7 @@
 // (UTC; later loads only read the count). If the count can't be loaded, nothing is shown.
 (() => {
   const VISITS_URL = "https://visits.apoorvdarshan.com/v1/peek-a-pupil";
-  const VISIT_DAY_KEY = "visit-day";
+  const VISIT_DAY_KEY = "peek-a-pupil:visit-day";
 
   const visitCount = document.getElementById("visit-count");
   if (

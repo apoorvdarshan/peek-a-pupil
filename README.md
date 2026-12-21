@@ -4,7 +4,7 @@ Peek-A-Pupil is a **horror-themed, interactive web app** where a monstrous eye t
 
 ## 🔗 Live Preview
 
-🎯 [https://peek-a-pupil.apoorvdarshan.com](https://peek-a-pupil.apoorvdarshan.com)
+🎯 [https://apoorvdarshan.github.io/peek-a-pupil/](https://apoorvdarshan.github.io/peek-a-pupil/)
 
 ## 💻 GitHub Code
 
