@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peek-a-pupil.apoorvdarshan.com/sitemap.xml
