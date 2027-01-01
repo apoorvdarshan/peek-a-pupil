@@ -2,9 +2,9 @@
 
 Peek-A-Pupil is a **horror-themed, interactive web app** where a monstrous eye tracks your real-time hand gestures using your webcam. Powered by **MediaPipe** and **JavaScript**, it responds to palm movement, blinks when you fist, and turns red when you point — creating a truly creepy and immersive experience.
 
-## 🔗 Live Preview
+## 🔗 Run it
 
-🎯 [https://peek-a-pupil.apoorvdarshan.com/](https://peek-a-pupil.apoorvdarshan.com/)
+There is no hosted version. To run it, clone the repository, start `python3 -m http.server` in its folder and open http://localhost:8000.
 
 ## 💻 GitHub Code
 
